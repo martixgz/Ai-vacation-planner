@@ -1,0 +1,7 @@
+# Ignore local secrets
+.streamlit/secrets.toml
+
+# Ignore Python runtime files
+__pycache__/
+*.pyc
+.env
